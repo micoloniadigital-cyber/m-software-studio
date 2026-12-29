@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://msoftware.micoloniadigital.com/sitemap.xml
